@@ -15,3 +15,7 @@ where
 When the following prompt appears<br>
 `ready>`<br>
 insert an aggregate query. Type `bye` to quit.
+
+### Example
+Allowed queries are like<br>
+`SELECT sum(...) FROM... WHERE...`
